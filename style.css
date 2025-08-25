@@ -1,0 +1,43 @@
+.card-img-top {
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+  }
+  
+  .badge-soft {
+    background-color: rgba(13, 110, 253, 0.1);
+    color: #0d6efd;
+    border: 1px solid rgba(13, 110, 253, 0.2);
+    padding: 0.3em 0.6em;
+    border-radius: 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+.card {
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.text-muted {
+  font-size: 0.875rem;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+.modal-content {
+  overflow: hidden;
+  border-radius: var(--bs-modal-border-radius);
+}
+  
